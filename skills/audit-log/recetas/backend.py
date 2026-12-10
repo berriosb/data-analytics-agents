@@ -17,10 +17,8 @@ import json
 import os
 import sqlite3
 from abc import ABC, abstractmethod
-from datetime import datetime
 from pathlib import Path
 from typing import Any
-
 
 AUDIT_DIR = Path(os.environ.get(
     "AUDIT_LOG_DIR",

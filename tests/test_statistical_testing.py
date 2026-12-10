@@ -12,9 +12,7 @@ from __future__ import annotations
 
 import numpy as np
 import pytest
-
 from statistical_testing import recetas as st
-
 
 # -----------------------------------------------------------------------
 # effect_size

@@ -92,7 +92,7 @@ def _introspect_sqlite(engine: Engine) -> dict[str, Any]:
                 f"PRAGMA table_info({table_name})"
             ).fetchall()
             cols = []
-            for cid, name, ctype, notnull, default, pk in col_rows:
+            for _cid, name, ctype, notnull, _default, _pk in col_rows:
                 cols.append({
                     "name": name,
                     "type": ctype or "UNKNOWN",

@@ -14,12 +14,10 @@ Cobertura:
 from __future__ import annotations
 
 import pytest
-
-from audit_log import recetas as al
 from audit_log.recetas.redact import (
     PiiPattern,
-    set_extra_patterns,
     redact_pii,
+    set_extra_patterns,
 )
 
 

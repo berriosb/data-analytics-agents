@@ -17,9 +17,7 @@ un warehouse real). Eso queda cubierto por `make test-snowflake` /
 from __future__ import annotations
 
 import pytest
-
 from sql_cloud_warehouse import recetas as scw
-
 
 # -----------------------------------------------------------------------
 # detect_auth_method

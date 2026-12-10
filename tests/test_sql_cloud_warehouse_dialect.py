@@ -15,9 +15,7 @@ Cobertura:
 from __future__ import annotations
 
 import pytest
-
 from sql_cloud_warehouse import recetas as scw
-
 
 # -----------------------------------------------------------------------
 # DATE_TRUNC — el caso mas confuso (BigQuery invierte los args)

@@ -16,7 +16,7 @@ from typing import Any
 import numpy as np
 from scipy import stats
 
-from .effect_size import cohen_label, eta_squared_label, cohens_d
+from .effect_size import cohen_label, cohens_d, eta_squared_label
 
 
 def _drop_nan(*arrays: np.ndarray) -> list[np.ndarray]:

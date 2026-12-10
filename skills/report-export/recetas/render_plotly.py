@@ -15,7 +15,6 @@ import json
 import re
 from pathlib import Path
 
-
 _PLYO_HTML_RE = re.compile(
     r"Plotly\.newPlot\((.*?)\)\s*;?\s*</script>", re.DOTALL
 )

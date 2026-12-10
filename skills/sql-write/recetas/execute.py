@@ -17,10 +17,10 @@ Modos:
 from __future__ import annotations
 
 import time
-from pathlib import Path
 from typing import Any
 
 import pandas as pd
+
 try:
     from sqlalchemy.engine import Engine
 except ImportError:

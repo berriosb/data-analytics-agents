@@ -17,7 +17,6 @@ from __future__ import annotations
 
 from typing import Literal
 
-
 ChartType = Literal[
     "line", "bar", "histogram", "box", "violin",
     "scatter", "density_heatmap", "pie", "heatmap",
@@ -131,6 +130,6 @@ def orientation_for_labels(labels: list[str], threshold: int = 8) -> Literal["h"
     Returns:
         'h' (horizontal) si algun label supera threshold, sino 'v' (vertical).
     """
-    if any(len(str(l)) > threshold for l in labels):
+    if any(len(str(label)) > threshold for label in labels):
         return "h"
     return "v"

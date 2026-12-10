@@ -16,7 +16,6 @@ from __future__ import annotations
 import numpy as np
 import pandas as pd
 
-
 # Tokens de string que representan nulos. FROZENSET para que sea hashable
 # y compartible. Caso-insensitive en la practica: '' 'nan' 'NaN' 'NAN'
 # 'null' 'NULL' 'None' 'none' '?' — los CSV varian.

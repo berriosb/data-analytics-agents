@@ -26,8 +26,11 @@ Uso:
 """
 
 from .chart_selector import (
-    recommend_chart_type, validate_pie, validate_bar_x_not_categorical_for_line,
-    orientation_for_labels, ChartType,
+    ChartType,
+    orientation_for_labels,
+    recommend_chart_type,
+    validate_bar_x_not_categorical_for_line,
+    validate_pie,
 )
 
 __all__ = [

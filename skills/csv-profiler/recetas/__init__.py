@@ -21,10 +21,13 @@ Uso:
     rows = [cp.profile_column(df_norm[col]) for col in df_norm.columns]
 """
 
-from .normalize import normalize_nulls, null_count, NULL_TOKENS
+from .normalize import NULL_TOKENS, normalize_nulls, null_count
 from .profile import (
-    count_outliers_iqr, numeric_stats, categorical_top,
-    datetime_range, profile_column,
+    categorical_top,
+    count_outliers_iqr,
+    datetime_range,
+    numeric_stats,
+    profile_column,
 )
 
 __all__ = [

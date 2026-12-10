@@ -37,8 +37,6 @@ import json
 import os
 from datetime import datetime, timezone
 from pathlib import Path
-from typing import Any
-
 
 _AUDIT_DIR = Path(os.environ.get("AUDIT_LOG_DIR",
                                   Path.home() / ".agents" / "audit"))

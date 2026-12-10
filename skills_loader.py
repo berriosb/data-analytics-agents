@@ -71,8 +71,6 @@ import importlib
 import importlib.util
 import sys
 from pathlib import Path
-from typing import Iterable
-
 
 __all__ = ["bootstrap", "load_skill_packages", "prime_and_alias_submodules"]
 
