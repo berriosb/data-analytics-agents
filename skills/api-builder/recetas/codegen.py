@@ -8,7 +8,7 @@ codigo fuente. NO escribe a disco (eso lo hace build.py).
 
 from __future__ import annotations
 
-from .analyze import AnalyzeResult, FuncInfo, ParamInfo
+from .analyze import AnalyzeResult
 
 
 def generate_pydantic_model(info: AnalyzeResult, model_name: str = "InputModel") -> str:

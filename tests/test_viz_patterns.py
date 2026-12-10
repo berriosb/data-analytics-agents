@@ -11,9 +11,7 @@ Cobertura:
 from __future__ import annotations
 
 import pytest
-
 from viz_patterns import recetas as vp
-
 
 # -----------------------------------------------------------------------
 # recommend_chart_type

@@ -24,7 +24,6 @@ import re
 
 from .errors import BlockedOperationError
 
-
 ALLOWED_KEYWORDS = frozenset({"CREATE", "INSERT"})
 
 # Keywords de operaciones destructivas — NUNCA permitidas en modo conservador.
@@ -139,10 +138,6 @@ def _validate_statement(stmt: str) -> None:
     if first == "CREATE":
         if len(tokens) < 2:
             raise BlockedOperationError("CREATE sin tipo (TABLE/VIEW/INDEX)", stmt)
-        # Tokens validos que pueden seguir a CREATE sin ser el "kind":
-        valid_prefix_tokens = {"TABLE", "VIEW", "INDEX", "OR", "REPLACE",
-                               "UNIQUE", "TEMP", "TEMPORARY", "MATERIALIZED",
-                               "IF", "NOT"}
         # Recorremos tokens[1:] buscando el kind. Si encontramos OR/REPLACE,
         # los salteamos. Si encontramos IF NOT EXISTS, lo salteamos.
         kind = None

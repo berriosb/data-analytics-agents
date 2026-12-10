@@ -13,7 +13,6 @@ from __future__ import annotations
 
 import numpy as np
 
-
 # Umbrales de Cohen (1988) para d de Cohen:
 #   < 0.2  → insignificante
 #   < 0.5  → pequeno
@@ -36,7 +35,7 @@ def cohen_label(d: float | None) -> str:
     if d is None or not np.isfinite(d):
         return ""
     d = abs(d)
-    for thr, label in zip(COHEN_THRESHOLDS, COHEN_LABELS):
+    for thr, label in zip(COHEN_THRESHOLDS, COHEN_LABELS, strict=False):
         if d < thr:
             return label
     return COHEN_LABELS[-1]

@@ -13,7 +13,6 @@ warehouses cuando arme queries (que era el gap real del toolkit).
 
 from __future__ import annotations
 
-
 DIALECTS = ("snowflake", "bigquery", "redshift", "databricks")
 
 

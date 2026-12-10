@@ -14,10 +14,10 @@ Modulos:
 - verify: valida que el output de cada formato sea correcto
 """
 
+from .build_html import build_html
 from .parse_insights import parse_insights_markdown
 from .render_plotly import collect_charts, plotly_html_to_png
-from .build_html import build_html
-from .verify import verify_pdf, verify_ppt, verify_html
+from .verify import verify_html, verify_pdf, verify_ppt
 
 try:
     from .build_pdf import build_pdf

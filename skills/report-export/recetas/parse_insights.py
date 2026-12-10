@@ -18,7 +18,6 @@ import re
 from pathlib import Path
 from typing import Any
 
-
 _FRONTMATTER_RE = re.compile(r"^---\s*\n(.*?)\n---\s*\n", re.DOTALL)
 _INSIGHT_HEADER_RE = re.compile(
     r"^#{1,3}\s+(?:Insight\s+)?(\d+)[:.\s]+(.+?)\s*$", re.MULTILINE

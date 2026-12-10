@@ -15,7 +15,6 @@ Cobertura:
 from __future__ import annotations
 
 import pytest
-
 from sql_write import recetas as sw
 from sql_write.recetas.errors import BlockedOperationError
 from sql_write.recetas.validate import SqlWriteNoAllowedError

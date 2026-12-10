@@ -19,7 +19,8 @@ def verify_pdf(path: str | Path) -> bool:
     if head != b"%PDF":
         return False
     # Validar que pdfinfo lo puede abrir (si esta disponible)
-    import shutil, subprocess
+    import shutil
+    import subprocess
     if shutil.which("pdfinfo"):
         try:
             r = subprocess.run(["pdfinfo", str(p)], capture_output=True, timeout=10)

@@ -42,7 +42,6 @@ except ImportError:
 
 from .errors import MissingCredentialsError, MissingDependencyError
 
-
 SUPPORTED = ("snowflake", "bigquery", "redshift", "databricks")
 
 AuthMethod = Literal["password", "oauth", "pat", "service_principal"]
@@ -268,8 +267,8 @@ def _connect_bigquery(overrides: dict[str, Any]) -> Engine:
     creds = _gather_creds(required, "bigquery", overrides)
 
     try:
-        from sqlalchemy_bigquery import BigQueryDialect  # noqa: F401
         from sqlalchemy import create_engine
+        from sqlalchemy_bigquery import BigQueryDialect  # noqa: F401
     except ImportError as e:
         raise MissingDependencyError(
             "sqlalchemy-bigquery",
@@ -290,8 +289,8 @@ def _connect_redshift(overrides: dict[str, Any]) -> Engine:
     creds = _gather_creds(required, "redshift", overrides)
 
     try:
-        from sqlalchemy_redshift import register_dialect  # noqa: F401
         from sqlalchemy import create_engine
+        from sqlalchemy_redshift import register_dialect  # noqa: F401
     except ImportError as e:
         raise MissingDependencyError(
             "sqlalchemy-redshift",

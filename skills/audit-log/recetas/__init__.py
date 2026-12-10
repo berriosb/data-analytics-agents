@@ -16,13 +16,17 @@ Cross-cutting:
   DEBE importar `audit_log` de aca y registrar cada operacion.
 """
 
-from .redact import redact_pii, set_extra_patterns, DEFAULT_PATTERNS
 from .backend import (
-    JsonlBackend, SqliteBackend, get_backend, AUDIT_DIR, LOG_FILE,
+    AUDIT_DIR,
+    LOG_FILE,
+    JsonlBackend,
+    SqliteBackend,
+    get_backend,
 )
 from .init import init_audit_log
-from .write import audit_log, audit_event, AuditEvent
 from .query import query_audit
+from .redact import DEFAULT_PATTERNS, redact_pii, set_extra_patterns
+from .write import AuditEvent, audit_event, audit_log
 
 __all__ = [
     "redact_pii",

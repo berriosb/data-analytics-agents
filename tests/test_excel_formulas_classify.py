@@ -18,9 +18,7 @@ Cobertura:
 from __future__ import annotations
 
 import pytest
-
 from excel_formulas import recetas as ef
-
 
 # -----------------------------------------------------------------------
 # Categorizacion por tipo de formula

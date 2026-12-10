@@ -29,8 +29,8 @@ Uso:
     print(res["p_value"], res["effect_label"])
 """
 
-from .effect_size import cohen_label, eta_squared_label, cohens_d
-from .tests import t_test_ind, mann_whitney_u, anova_oneway
+from .effect_size import cohen_label, cohens_d, eta_squared_label
+from .tests import anova_oneway, mann_whitney_u, t_test_ind
 
 __all__ = [
     "cohen_label",

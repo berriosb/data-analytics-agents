@@ -19,10 +19,10 @@ build_report funciona igual pero sin la seccion de dependencias.
 
 from __future__ import annotations
 
-from .extract import extract_formulas
-from .classify import classify_formula, FORMULA_CATEGORIES
-from .report import build_report
+from .classify import FORMULA_CATEGORIES, classify_formula
 from .errors import ExcelFormulaError
+from .extract import extract_formulas
+from .report import build_report
 
 __all__ = [
     "extract_formulas",

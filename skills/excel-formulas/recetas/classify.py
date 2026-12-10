@@ -19,7 +19,6 @@ from __future__ import annotations
 import re
 from typing import Any
 
-
 FORMULA_CATEGORIES = (
     "aggregate", "lookup", "logical", "text", "date",
     "financial", "math", "info", "error", "volatile", "other",

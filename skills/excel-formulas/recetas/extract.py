@@ -18,7 +18,6 @@ from openpyxl import load_workbook
 from .classify import classify_formula
 from .errors import ExcelFormulaError
 
-
 _ERROR_PREFIXES = ("#NULL!", "#DIV/0!", "#VALUE!", "#REF!", "#NAME?",
                    "#NUM!", "#N/A", "#GETTING_DATA", "#SPILL!", "#CALC!")
 
@@ -50,7 +49,7 @@ def extract_formulas(path: str | Path,
     """
     p = Path(path)
     if not p.exists():
-        raise ExcelFormulaError(f"El archivo no existe", str(p))
+        raise ExcelFormulaError("El archivo no existe", str(p))
 
     # Cargar DOS veces: una para formulas, otra para valores cached
     try:
